@@ -1,1 +1,6 @@
-{"version":"0.0.0","url":"https://github.com/bapp234/mcgs-recovery-tool-releases/releases/latest/download/MCGS-Recovery-Tool.exe","sha256":"CHO-EXE-THAT","notes":"Chua phat hanh ban nao. Cho Amelia build exe tren Windows, tao GitHub Release dinh kem exe, roi cap nhat version+sha256 tai day."}
+{
+  "version": "1.1.3",
+  "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/v1.1.3/MCGS-Recovery-Tool.exe",
+  "sha256": "CHO-EXE-THAT",
+  "notes": "v1.1.3: sua loi thieu class noi bo McgsJetAssembler$1 khien buoc verify sap NoClassDefFoundError. CHO Amelia build exe tren Windows, dinh kem vao Release v1.1.3, roi thay sha256 CHO-EXE-THAT bang SHA that in ra luc build."
+}
