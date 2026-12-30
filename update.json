@@ -1,6 +1,6 @@
 {
-  "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/v1.2.1/MCGS-Recovery-Tool.exe",
-  "version": "1.2.1",
-  "sha256": "74a4f306c5c09296d473d97a73e5796f77726182985dfa4ae90b4f9ca07fe69e",
-  "notes": ""
+  "sha256": "969de56e7d02089333c0d059e00510692353439ce2de6c4578a56e7cb31417b2",
+  "notes": "",
+  "version": "1.2.2",
+  "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/v1.2.2/MCGS-Recovery-Tool.exe"
 }
