@@ -110,16 +110,554 @@
         "AlarmTableView.ui",
         "AlarmScrollBar.ui",
         "DrawRecipe.ui",
+        "DrawButtonKeycode.ui",
         "DrawGif.ui",
         "XYPicture.ui",
-        "DrawQRcode.ui",
-        "DrawButtonKeycode.ui"
+        "DrawQRcode.ui"
       ],
       "targets": [
         "ActiveX"
       ],
       "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/activex_336.zip",
       "sha256": "64df4ed51fe6a077ffa2c05973cb5ba4abbe7e657647f99ebd667038bb575048"
+    },
+    {
+      "id": "plc_ab",
+      "name": "PLC AB (Allen-Bradley)",
+      "kind": "driver",
+      "matches": [
+        "ab_df1_ethernet.ui",
+        "ab_fd.ui",
+        "ab_hd.ui",
+        "compactlogixtcp.ui",
+        "AB_DF1_以太网",
+        "AB以太网",
+        "AB全双工",
+        "AB半双工"
+      ],
+      "targets": [
+        "Drivers/PLC/AB"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_ab.zip",
+      "sha256": "61ec61d1bf19682e3bbb77db9d754ef424f4145d06f7fc1052de45df3315313f"
+    },
+    {
+      "id": "plc_beckhoff",
+      "name": "PLC Beckhoff (ADS)",
+      "kind": "driver",
+      "matches": [
+        "beckhoff_ads.ui",
+        "beckhoff_ads_ethernet_freetag.ui",
+        "ADS",
+        "倍福_ADS_以太网_自由标签"
+      ],
+      "targets": [
+        "Drivers/PLC/Beckhoff"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_beckhoff.zip",
+      "sha256": "1a4c169ed9f357707b04366d2f2947d8a8ffdfb409e8025aa264bf87b83f4b76"
+    },
+    {
+      "id": "plc_codesys",
+      "name": "PLC CODESYS v3",
+      "kind": "driver",
+      "matches": [
+        "codesystag.ui",
+        "Codesys v3_自由标签"
+      ],
+      "targets": [
+        "Drivers/PLC/Codesys"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_codesys.zip",
+      "sha256": "c9e6ca79c0423a866737c134310e8d2145e65feaf5fe18e3f04722e49917f754"
+    },
+    {
+      "id": "plc_inovance",
+      "name": "PLC Inovance (H5U)",
+      "kind": "driver",
+      "matches": [
+        "h5u_modbustcp.ui",
+        "H5U"
+      ],
+      "targets": [
+        "Drivers/PLC/Inovance"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_inovance.zip",
+      "sha256": "02ab2eb14528e14c8a2b0023156f969c217bf0ed0e956f2f023c7614cf93c720"
+    },
+    {
+      "id": "plc_lg",
+      "name": "PLC LG (Master-K)",
+      "kind": "driver",
+      "matches": [
+        "lg_masterk_cnet.ui",
+        "lg_masterk_cpu.ui",
+        "LG_MasterK系列Cnet模块",
+        "LG_MasterK系列编程口"
+      ],
+      "targets": [
+        "Drivers/PLC/LG"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_lg.zip",
+      "sha256": "84851550ef0b9b83f182c1baebedcb5df54098d0d1fc55833db60528ee1dff39"
+    },
+    {
+      "id": "plc_opcua",
+      "name": "PLC OPC UA",
+      "kind": "driver",
+      "matches": [
+        "opcuaserver.ui"
+      ],
+      "targets": [
+        "Drivers/PLC/OPCUA"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_opcua.zip",
+      "sha256": "a9cf68e1573368a041f657f0c9aaddfaf6a16eead6006beb80badc03a2bb786d"
+    },
+    {
+      "id": "plc_mitsubishi",
+      "name": "PLC Mitsubishi (FX/Q/MC)",
+      "kind": "driver",
+      "matches": [
+        "fx-232ex.ui",
+        "fx-485ex.ui",
+        "fx3_ethernet.ui",
+        "fx5_ethernet.ui",
+        "fx5u_ethernet_tag.ui",
+        "melsec_q.ui",
+        "melsec_qcpu.ui",
+        "mitsubishi_mc_4c_f5.ui",
+        "mitsubishi_slmp_tag.ui",
+        "plc_melsec_q_tcpip_ex.ui",
+        "三菱_FX3U以太网",
+        "三菱_FX5U_以太网_自由标签",
+        "三菱_FX5U串口",
+        "三菱_FX5U以太网",
+        "三菱_FX系列串口",
+        "三菱_FX系列编程口",
+        "三菱_Q系列串口",
+        "三菱_Q系列以太网",
+        "三菱_Q系列编程口",
+        "三菱_R&L系列_以太网_自由标签"
+      ],
+      "targets": [
+        "Drivers/PLC/三菱"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_mitsubishi.zip",
+      "sha256": "f927d3ccaf60e56bea113657d3802c6390e7d74e1d57af787579fbfbfa51273a"
+    },
+    {
+      "id": "plc_vigor",
+      "name": "PLC Vigor (丰炜)",
+      "kind": "driver",
+      "matches": [
+        "vigor.ui",
+        "vigor_vs.ui",
+        "VIGOR_VB系列PLC",
+        "VIGOR_VS系列PLC"
+      ],
+      "targets": [
+        "Drivers/PLC/丰炜"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_vigor.zip",
+      "sha256": "915867ed2bf250197adf8b5ba0926824569321baed3e35e9e25b7341307f02af"
+    },
+    {
+      "id": "plc_xinje",
+      "name": "PLC Xinje (信捷 XC/XD/XL)",
+      "kind": "driver",
+      "matches": [
+        "thingetxc-modbus.ui",
+        "xinje_xd_modbusrtuex.ui",
+        "xinje_xl5e_modbustcp.ui",
+        "信捷XC驱动",
+        "信捷XD驱动",
+        "信捷XL5E以太网"
+      ],
+      "targets": [
+        "Drivers/PLC/信捷"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_xinje.zip",
+      "sha256": "cbd3c8bf349c73295f2f18666c9db31c38271c6d0cd77622900dfd1514fbd201"
+    },
+    {
+      "id": "plc_delta",
+      "name": "PLC Delta (台达 DVP/AS)",
+      "kind": "driver",
+      "matches": [
+        "dtle_as300tcp.ui",
+        "dvp_plc.ui",
+        "AS300以太网",
+        "DVP"
+      ],
+      "targets": [
+        "Drivers/PLC/台达"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_delta.zip",
+      "sha256": "a6b3d6162f2e4b17759a405937addf60c2ea9bae6278720d408ec1835dfb45dc"
+    },
+    {
+      "id": "plc_hollysys",
+      "name": "PLC HollySys (和利时)",
+      "kind": "driver",
+      "matches": [
+        "le_modbusrtu.ui",
+        "lm_modbus_rtu.ui",
+        "LE-MODBUS-RTU",
+        "LM-MODBUS-RTU"
+      ],
+      "targets": [
+        "Drivers/PLC/和利时"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_hollysys.zip",
+      "sha256": "d7c2729c94b1880d3bd96d43a888a0bbff03ed3b5112a8253928aa9ca30217c1"
+    },
+    {
+      "id": "plc_keyence",
+      "name": "PLC Keyence (基恩士 KV)",
+      "kind": "driver",
+      "matches": [
+        "kv1000.ui",
+        "kv5500.ui",
+        "kv8000.ui",
+        "KV1000",
+        "kv5500以太网",
+        "基恩士_KV8000_以太网_自由标签"
+      ],
+      "targets": [
+        "Drivers/PLC/基恩士"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_keyence.zip",
+      "sha256": "188f5afec7f2de1bbb4ca36d004d13d6aefe2f82dffafd28ff7d88b4976a222f"
+    },
+    {
+      "id": "plc_yaskawa",
+      "name": "PLC Yaskawa (安川 MP/Memobus)",
+      "kind": "driver",
+      "matches": [
+        "ext-memobus-set.ui",
+        "ext-memobus-set_3000.ui",
+        "yaskawa_mp_memobustcpip.ui",
+        "安川MP3000控制器以太网",
+        "安川MP控制器MEMOBUS以太网",
+        "安川MP控制器MEMOBUS扩展以太网"
+      ],
+      "targets": [
+        "Drivers/PLC/安川"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_yaskawa.zip",
+      "sha256": "414fbebd8cb4a6ee2ad8e2ed399e369437571313d6e933113cc39e4488eb728f"
+    },
+    {
+      "id": "plc_panasonic",
+      "name": "PLC Panasonic (松下 FP)",
+      "kind": "driver",
+      "matches": [
+        "nationalfp.ui",
+        "panasonicfp7ethernet.ui",
+        "panasonicfpethernet.ui",
+        "松下FP7以太网",
+        "松下FP以太网",
+        "松下FP通讯口"
+      ],
+      "targets": [
+        "Drivers/PLC/松下"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_panasonic.zip",
+      "sha256": "b361e59c305c642fce3f6f415e69a2291a84d827383142ecb2cc7ece7a69bb2d"
+    },
+    {
+      "id": "plc_yokogawa",
+      "name": "PLC Yokogawa (横河 FA-M3)",
+      "kind": "driver",
+      "matches": [
+        "fa_m3tcp.ui",
+        "fa_m3tcp"
+      ],
+      "targets": [
+        "Drivers/PLC/横河"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_yokogawa.zip",
+      "sha256": "679d0a3c45b414065bc32859e81b9c96d56219c7491a641a4f85788a4661a271"
+    },
+    {
+      "id": "plc_omron",
+      "name": "PLC Omron (欧姆龙 HostLink/FINS)",
+      "kind": "driver",
+      "matches": [
+        "omronfinsethernet.ui",
+        "omronfinsserial.ui",
+        "omronhostlinkex.ui",
+        "omronnj.ui",
+        "omronnj_tag.ui",
+        "HostLink",
+        "欧姆龙_FINS串口",
+        "欧姆龙_FINS以太网",
+        "欧姆龙_NJ以太网",
+        "欧姆龙_NJ以太网_标签"
+      ],
+      "targets": [
+        "Drivers/PLC/欧姆龙"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_omron.zip",
+      "sha256": "8280aa9ea2543f6e221c18b6b7d997eeb7787144ae8b04cdd827afd675628afe"
+    },
+    {
+      "id": "plc_fatek",
+      "name": "PLC Fatek (永宏 FB)",
+      "kind": "driver",
+      "matches": [
+        "fatek_plc.ui"
+      ],
+      "targets": [
+        "Drivers/PLC/永宏"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_fatek.zip",
+      "sha256": "afcd1fc4cc0e1d5b187d1ce7239ed77fdbf5da28de4c0fb8a4391145dcc26165"
+    },
+    {
+      "id": "plc_huichuan",
+      "name": "PLC Inovance/汇川 (AM600/H3U)",
+      "kind": "driver",
+      "matches": [
+        "am600.ui",
+        "h3u_modbustcp.ui",
+        "汇川AM600以太网",
+        "汇川H3U以太网"
+      ],
+      "targets": [
+        "Drivers/PLC/汇川"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_huichuan.zip",
+      "sha256": "e794e277932bfe931018e0df6bd6cf61fbc4ebdff431a014057238b782bd1e29"
+    },
+    {
+      "id": "plc_haiwell",
+      "name": "PLC Haiwell (海为)",
+      "kind": "driver",
+      "matches": [
+        "haiwellrtu.ui"
+      ],
+      "targets": [
+        "Drivers/PLC/海为"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_haiwell.zip",
+      "sha256": "9547a556301eff1a3bb17b3d59f945b5cb9fa863e040b1460bd8ca7c73c8c9b6"
+    },
+    {
+      "id": "plc_lanpufeng",
+      "name": "PLC Lanpufeng (蓝普锋 RPC)",
+      "kind": "driver",
+      "matches": [
+        "rpc2000_modbus_rtu.ui",
+        "rpc2000_modbus_tcp.ui",
+        "rpc3000_modbus_rtu.ui",
+        "rpc3000_modbus_tcp.ui",
+        "RPC2000_MODBUS_RTU",
+        "RPC2000_MODBUS_TCP",
+        "RPC3000_MODBUS_RTU",
+        "RPC3000_MODBUS_TCP"
+      ],
+      "targets": [
+        "Drivers/PLC/蓝普锋"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_lanpufeng.zip",
+      "sha256": "680e6bb37dd3ce00fdac9e86eb995dbe9a64aaddeb3b2b22174036451245f9d6"
+    },
+    {
+      "id": "plc_siemens",
+      "name": "PLC Siemens (S7-200/1200/1500/MPI)",
+      "kind": "driver",
+      "matches": [
+        "cp443_1_ex.ui",
+        "mpi.ui",
+        "s7200cp243_1_ex.ui",
+        "s7_200ppi.ui",
+        "siemens_1200_ex.ui",
+        "siemens_1500.ui",
+        "siemens_s7_1500_1200_tag.ui",
+        "smart200_ex.ui",
+        "S7-1500以太网",
+        "S7200PPI",
+        "S7300MPI",
+        "S7CP243_1TCP",
+        "S7CP343&443TCP",
+        "Siemens_1200以太网",
+        "Smart200",
+        "西门子_S7_1500&1200_以太网_自由标签"
+      ],
+      "targets": [
+        "Drivers/PLC/西门子"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_siemens.zip",
+      "sha256": "71053b39289a88d83906baf96ca26e2e26ec233213c9d7f60f321fedd6b5cfc9"
+    },
+    {
+      "id": "plc_dwin",
+      "name": "PLC DWIN (迪文 DGUS/T5L)",
+      "kind": "driver",
+      "matches": [
+        "dgus.ui",
+        "t5l_dgus.ui",
+        "DGUS",
+        "DGUSII"
+      ],
+      "targets": [
+        "Drivers/PLC/迪文"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_dwin.zip",
+      "sha256": "38c18276c83cb65ad54b9677bd4771a6098d91238bfbd535cba96506eda39123"
+    },
+    {
+      "id": "plc_megmeet",
+      "name": "PLC Megmeet (麦格米特)",
+      "kind": "driver",
+      "matches": [
+        "emerson_ec.ui"
+      ],
+      "targets": [
+        "Drivers/PLC/麦格米特"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/plc_megmeet.zip",
+      "sha256": "72d2dacfc58f605a23e426a5ad7c08c42afaac89a74459394ef5dbff18ca70fb"
+    },
+    {
+      "id": "meter_yuguang",
+      "name": "Meter Yuguang (宇光仪表)",
+      "kind": "driver",
+      "matches": [
+        "aidev.ui",
+        "AI系列仪表"
+      ],
+      "targets": [
+        "Drivers/仪表类/宇光仪表"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/meter_yuguang.zip",
+      "sha256": "266f8e07a8804cd23820d64d991f1af215d17119aaa439265a252b29ca56c983"
+    },
+    {
+      "id": "meter_shimaden",
+      "name": "Meter Shimaden (岛电仪表)",
+      "kind": "driver",
+      "matches": [
+        "shimaden.ui"
+      ],
+      "targets": [
+        "Drivers/仪表类/岛电仪表"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/meter_shimaden.zip",
+      "sha256": "bf024143efd666bc8e6a476852d0e065633e7cf04c94c929020e607ae55a962f"
+    },
+    {
+      "id": "meter_omron_e5",
+      "name": "Meter Omron E5 (欧姆龙E5)",
+      "kind": "driver",
+      "matches": [
+        "omron_e5xn.ui"
+      ],
+      "targets": [
+        "Drivers/仪表类/欧姆龙E5系列仪表"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/meter_omron_e5.zip",
+      "sha256": "b114e7faf8540991a0a17b8f31ebb77d4c287f5b5e6a4789c4da9db7a1649804"
+    },
+    {
+      "id": "gen_modbus",
+      "name": "Generic Modbus (RTU/ASCII/TCP)",
+      "kind": "driver",
+      "matches": [
+        "modbusascii.ui",
+        "modbuscommslave_str.ui",
+        "modbusrtubasezero.ui",
+        "modbusrtuex_str.ui",
+        "modbustcp_str.ui",
+        "modbustcpipslave_str.ui",
+        "ModbusAscII",
+        "ModbusCommSlave",
+        "ModbusRTU",
+        "ModbusRtuBaseZero",
+        "ModbusTCP",
+        "ModbusTCPIPSlave"
+      ],
+      "targets": [
+        "Drivers/通用设备/Modbus"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/gen_modbus.zip",
+      "sha256": "ed08963a979d6385d0f8ac8db8070e0fc7e361c86b0b6db0987d4cce714c9579"
+    },
+    {
+      "id": "gen_mqtt",
+      "name": "Generic MQTT",
+      "kind": "driver",
+      "matches": [
+        "mqtt.ui"
+      ],
+      "targets": [
+        "Drivers/通用设备/MQTT"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/gen_mqtt.zip",
+      "sha256": "a56caac57bff8f229f23db6e319c730797a9cc556f249e1f3cdcc72b5b7a69f5"
+    },
+    {
+      "id": "gen_tpccontrol",
+      "name": "TPC System Control",
+      "kind": "driver",
+      "matches": [
+        "tpccontrol.ui"
+      ],
+      "targets": [
+        "Drivers/通用设备/TPC系统控制"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/gen_tpccontrol.zip",
+      "sha256": "fe1ce5f0ac28602ba10ee0a7228df604112caa659c64903f657ef47fe297cebd"
+    },
+    {
+      "id": "gen_printer",
+      "name": "Micro Printer (微型打印机)",
+      "kind": "driver",
+      "matches": [
+        "wh102.ui"
+      ],
+      "targets": [
+        "Drivers/通用设备/微型打印机"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/gen_printer.zip",
+      "sha256": "b13f41575096bdb15da0817b0fad009ca8d0e47bfd178167462d7142a3cbce4d"
+    },
+    {
+      "id": "gen_simulator",
+      "name": "Simulated Data Device",
+      "kind": "driver",
+      "matches": [
+        "monidevdrv.ui"
+      ],
+      "targets": [
+        "Drivers/通用设备/模拟数据设备"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/gen_simulator.zip",
+      "sha256": "6273ded558936cad1ec46fa82897deaf9dcd794fa50e61a94a183d19d6c559c2"
+    },
+    {
+      "id": "gen_iot",
+      "name": "IoT / 4G / WiFi / VPN",
+      "kind": "driver",
+      "matches": [
+        "4g.ui",
+        "iot_ali.ui",
+        "mqtt_std.ui",
+        "vpn.ui",
+        "wifi.ui",
+        "4G",
+        "VPN",
+        "WIFI",
+        "通用MQTT",
+        "阿里云驱动"
+      ],
+      "targets": [
+        "Drivers/通用设备/物联网"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/gen_iot.zip",
+      "sha256": "b7f045e396e50df0dd4a264d876a46619b5b8889f355c69dc2a9b46664878069"
     }
   ]
 }
