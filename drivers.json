@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "codesys_freetag",
+      "name": "CODESYS v3 (Free Tag)",
+      "kind": "driver",
+      "matches": [
+        "codesystag.ui",
+        "CODESYS_以太网_自由标签"
+      ],
+      "targets": [
+        "Drivers/PLC/Codesys/Codesys v3_自由标签",
+        "Drivers/用户定制设备/codesys_以太网_自由标签"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/codesys_freetag.zip",
+      "sha256": "d5ea1f7843d447ea1cf6053ce7174f025a8b4da023d24cd30d9194f8b066e34f"
+    },
+    {
+      "id": "am600",
+      "name": "Inovance AM600-ModbusTCP",
+      "kind": "driver",
+      "matches": [
+        "am600.ui",
+        "汇川AM600-ModbusTCP"
+      ],
+      "targets": [
+        "Drivers/PLC/汇川/汇川AM600以太网"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/am600.zip",
+      "sha256": "594cbec99eb821568790896b89a2b02ee571264af5c9a7ef6803daf7e0a15cb6"
+    },
+    {
+      "id": "siemens_1200",
+      "name": "Siemens S7-1200 Ethernet",
+      "kind": "driver",
+      "matches": [
+        "siemens_1200_ex.ui",
+        "Siemens_1200"
+      ],
+      "targets": [
+        "Drivers/PLC/西门子/Siemens_1200以太网"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/siemens_1200.zip",
+      "sha256": "37864b47a6117b83dd3ef3ee12d46d5f6c15a2d0a951491759a36a43e9195e77"
+    },
+    {
+      "id": "mitsubishi_fx",
+      "name": "Mitsubishi FX Serial",
+      "kind": "driver",
+      "matches": [
+        "fx-232ex.ui",
+        "三菱_FX系列_编程口"
+      ],
+      "targets": [
+        "Drivers/PLC/三菱/三菱_FX系列编程口"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/mitsubishi_fx.zip",
+      "sha256": "1d0ca81ed38834b37ba1e8aee2c291fcfa4e4e83bb05805df5da1bc04906574f"
+    },
+    {
+      "id": "h3u_modbustcp",
+      "name": "Inovance H3U ModbusTCP",
+      "kind": "driver",
+      "matches": [
+        "h3u_modbustcp.ui",
+        "汇川H3U以太网"
+      ],
+      "targets": [
+        "Drivers/PLC/汇川/汇川H3U以太网"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/h3u_modbustcp.zip",
+      "sha256": "906a56cc7d2311b30f1abfc4c08f1011cf09eb56ddcf0b92ea859a54de858a33"
+    },
+    {
+      "id": "h5u_modbustcp",
+      "name": "Inovance H5U ModbusTCP",
+      "kind": "driver",
+      "matches": [
+        "h5u_modbustcp.ui",
+        "H5U_MODBUSTCP"
+      ],
+      "targets": [
+        "Drivers/PLC/Inovance/H5U",
+        "Drivers/用户定制设备/h5u_modbustcp"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/h5u_modbustcp.zip",
+      "sha256": "54e0a181de0a4cf356b0ff09b2b8ef7e399df3607c395279da13495a2a12225a"
+    },
+    {
+      "id": "opcua_server",
+      "name": "OPC UA Server",
+      "kind": "driver",
+      "matches": [
+        "opcuaserver.ui",
+        "Opcua服务端"
+      ],
+      "targets": [
+        "Drivers/PLC/OPCUA",
+        "Drivers/用户定制设备/mcgspro_opcuaserver_7.0.3.6_20230822"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/opcua_server.zip",
+      "sha256": "830d4da7bf513672a4e1ee5a5b357a7ba92d7f8eeec1383c7e5766bd6d1b0ecf"
+    },
+    {
+      "id": "activex_336",
+      "name": "ActiveX Components (3.3.6)",
+      "kind": "activex",
+      "matches": [
+        "AlarmTableView.ui",
+        "AlarmScrollBar.ui",
+        "DrawRecipe.ui",
+        "DrawGif.ui",
+        "XYPicture.ui",
+        "DrawQRcode.ui",
+        "DrawButtonKeycode.ui"
+      ],
+      "targets": [
+        "ActiveX"
+      ],
+      "url": "https://github.com/bapp234/mcgs-recovery-tool-releases/releases/download/drivers-pack-v1/activex_336.zip",
+      "sha256": "64df4ed51fe6a077ffa2c05973cb5ba4abbe7e657647f99ebd667038bb575048"
+    }
+  ]
+}
